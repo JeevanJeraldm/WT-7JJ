@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WT-7JJ/static/css/main.3982bb5f.css",
+    "main.js": "/WT-7JJ/static/js/main.21a6de7d.js",
+    "index.html": "/WT-7JJ/index.html",
+    "main.3982bb5f.css.map": "/WT-7JJ/static/css/main.3982bb5f.css.map",
+    "main.21a6de7d.js.map": "/WT-7JJ/static/js/main.21a6de7d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3982bb5f.css",
+    "static/js/main.21a6de7d.js"
+  ]
+}
